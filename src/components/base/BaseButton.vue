@@ -8,16 +8,24 @@ Padrão: BEM
 -->
 
 <script setup lang="ts">
-withDefaults(
+import { computed } from 'vue'
+
+const props = withDefaults(
   defineProps<{
     variant?: 'primary' | 'secondary' | 'ghost'
     href?: string
-    to?: string
+    target?: string
+    rel?: string
   }>(),
   {
     variant: 'primary',
   }
 )
+
+const isExternal = computed(() => {
+  if (!props.href) return false
+  return props.href.startsWith('http://') || props.href.startsWith('https://')
+})
 </script>
 
 <template>
@@ -26,23 +34,13 @@ withDefaults(
     class="base-button"
     :class="`base-button--${variant}`"
     :href="href"
-    target="_blank"
-    rel="noreferrer"
+    :target="target ?? (isExternal ? '_blank' : undefined)"
+    :rel="rel ?? (isExternal ? 'noopener noreferrer' : undefined)"
   >
     <slot />
   </a>
-
-  <router-link
-    v-else-if="to"
-    class="base-button"
-    :class="`base-button--${variant}`"
-    :to="to"
-  >
-    <slot />
-  </router-link>
 
   <button v-else class="base-button" :class="`base-button--${variant}`">
     <slot />
   </button>
 </template>
-

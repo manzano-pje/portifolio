@@ -2,29 +2,22 @@
 ==============================================================================
 Nome: Typography.css
 Tipo: TOKEN
-Responsabilidade: Define os tokens visuais utilizados pelo design system.
-Padrão: BEM
+Responsabilidade: Define os tokens tipográficos utilizados pelo design system.
+Padrão: Design Tokens
 ==============================================================================
 */
 
 :root {
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
 
---font-family:
-Inter,
-system-ui,
-sans-serif;
-
-
---text-xs: .75rem;
---text-sm: .875rem;
---text-md: 1rem;
---text-lg: 1.25rem;
---text-xl: 2rem;
---text-hero:
-clamp(
-2.5rem,
-8vw,
-2.5rem
-);
-
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-base: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 2rem;
+  --text-3xl: 2.5rem;
+  --text-4xl: 2.75rem;
+  --text-hero: clamp(2.4rem, 5vw, 3.75rem);
 }
