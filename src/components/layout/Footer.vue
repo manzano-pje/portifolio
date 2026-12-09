@@ -31,7 +31,9 @@ Padrão: BEM
               <span class="footer-contact-icon footer-contact-icon--email" aria-hidden="true"></span>
               <span class="footer-contact-content">
                 <span class="footer-contact-label">E-mail</span>
-                <span class="footer-contact-value">manzano.pje@gmail.com</span>
+                   <span class="footer-contact-value">
+                     manzano.pje@gmail.com
+                   </span>
               </span>
             </a>
 
