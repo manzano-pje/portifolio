@@ -2,7 +2,7 @@
 ==============================================================================
 Nome: profile.ts
 Tipo: CONFIG
-Responsabilidade: Centraliza os conteúdos estáticos exibidos na interface.
+Responsabilidade: Centraliza os dados principais da seção Hero do portfólio.
 ==============================================================================
 */
 
@@ -12,10 +12,11 @@ import imageHero from '@/assets/images/profile/fundo1.png'
 export const profile: Profile = {
   name: 'Paulo Manzano',
   shortName: 'PM',
-  role: 'Desenvolvedor Java | Engenheiro de Software',
-  summary:'Engenheiro de Software especializado em Java, Spring Boot e construção de sistemas escaláveis.',
-  description: 'Construindo sistemas robustos com foco em qualidade de código, arquitetura de software e evolução contínua.',
- 
+  role: 'Java Backend Developer | Spring Boot',
+  summary:
+    'Construo APIs RESTful escaláveis e sistemas backend orientados a regras de negócio reais.',
+  description:
+    'Unindo engenharia Java 17+ e Spring Boot à experiência prática em gestão operacional, financeira e contratual.',
   photo: imageHero,
-  resumeUrl: ''
+  resumeUrl: 'https://www.linkedin.com/in/paulo-manzano',
 }

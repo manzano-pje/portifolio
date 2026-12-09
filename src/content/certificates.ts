@@ -2,47 +2,39 @@
 ==============================================================================
 Nome: certificates.ts
 Tipo: CONFIG
-Responsabilidade: Centraliza os conteúdos estáticos exibidos na interface.
+Responsabilidade: Centraliza a formação acadêmica e certificações relevantes.
 ==============================================================================
 */
 
-import type { CertificateGroup } from '@/types'
+import type { Certificate } from '@/types'
 
-export const certificateGroups: CertificateGroup[] = [
+export const certificates: Certificate[] = [
   {
-    category: 'Desenvolvimento Java',
-    certificates: [],
-  },
-  {
-    category: 'Spring Framework',
-    certificates: [],
-  },
-  {
-    category: 'Banco de Dados',
-    certificates: [],
-  },
-  {
-    category: 'Docker',
-    certificates: [],
-  },
-  {
-    category: 'Git e GitHub',
-    certificates: [],
-  },
-  {
+    id: 'ads',
+    name: 'Análise e Desenvolvimento de Sistemas (ADS)',
+    institution: 'Graduação Tecnológica',
+    year: 'Em andamento',
     category: 'Arquitetura de Software',
-    certificates: [],
   },
   {
-    category: 'Cloud Computing',
-    certificates: [],
+    id: 'java-backend',
+    name: 'Formação Java Backend & Spring Boot',
+    institution: 'DIO & Alura',
+    year: '2024 – 2025',
+    category: 'Desenvolvimento Java',
   },
   {
-    category: 'Redes de Computadores',
-    certificates: [],
+    id: 'pucrs-lideranca',
+    name: 'Aprender para Liderar',
+    institution: 'PUCRS',
+    year: '2024',
+    category: 'Arquitetura de Software',
   },
   {
-    category: 'Segurança',
-    certificates: [],
+    id: 'bootcamps-java',
+    name: 'Trilhas Cloud, APIs REST & Bancos Relacionais',
+    institution: 'Santander, Cognizant & TQI',
+    year: '2024',
+    category: 'Spring Framework',
   },
 ]

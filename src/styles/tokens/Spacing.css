@@ -2,18 +2,19 @@
 ==============================================================================
 Nome: Spacing.css
 Tipo: TOKEN
-Responsabilidade: Define os tokens visuais utilizados pelo design system.
-Padrão: BEM
+Responsabilidade: Define os tokens de espaçamento utilizados pelo design system.
+Padrão: Design Tokens
 ==============================================================================
 */
 
 :root {
-    --space-1:.25rem;
-    --space-2:.5rem;
-    --space-3:.75rem;
-    --space-4:1rem;
-    --space-5:1.5rem;
-    --space-6:2rem;
-    --space-7:3rem;
-    --space-8:5rem;
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 5rem;
+  --space-9: 6rem;
 }

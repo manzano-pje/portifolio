@@ -2,19 +2,17 @@
 ==============================================================================
 Nome: about.ts
 Tipo: CONFIG
-Responsabilidade: Centraliza os conteúdos estáticos exibidos na interface.
+Responsabilidade: Centraliza o texto de posicionamento da seção Sobre Mim.
 ==============================================================================
 */
 
-import type { Indicator } from '@/types'
-
 export const about = {
   paragraphs: [
-    'Sou desenvolvedor Backend Java com foco na construção de APIs REST, sistemas SaaS e arquiteturas escaláveis utilizando Spring Boot.',
-    'Atualmente desenvolvimento plataformas próprias como ProofChain, aplicando conceitos de multi-tenancy, microsserviços e integração de sistemas.',
-    'Tenho experiência em liderança, gestão de projetos e equipes, metodologias ágeis e visão de negócio.',
-    'Busco unir visão de produto e engenharia de software, desenvolvendo soluções que sejam não apenas funcionais, mas também organizadas, seguras.',
+    'Sou desenvolvedor Backend Java com foco na construção de APIs RESTful, sistemas SaaS e arquiteturas escaláveis utilizando Java 17+ e Spring Boot.',
+    'Trago anos de experiência na gestão operacional, financeira e contratual ponta a ponta — acompanhando todo o ciclo de vida do cliente, faturamento, mitigação de inadimplência e formalização de contratos.',
+    'Essa vivência prática orienta minha engenharia de software: modelo domínios, máquinas de estado e regras de negócio críticas aplicando Clean Code, SOLID, DDD e arquitetura em camadas.',
+    'Atualmente curso Análise e Desenvolvimento de Sistemas (ADS) e desenvolvo plataformas próprias como o ProofChain, unindo rigor técnico e visão real de produto.',
   ],
-  ctaLabel: 'Saiba mais sobre minha jornada',
+  ctaLabel: 'Ver trajetória profissional',
   ctaHref: '#experiencia',
 }

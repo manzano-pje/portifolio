@@ -4,3 +4,5 @@ dist
 !.vscode/extensions.json
 .env
 .env.*
+*.zip
+*.txt

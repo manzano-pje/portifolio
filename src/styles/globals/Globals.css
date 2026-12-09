@@ -2,11 +2,10 @@
 ==============================================================================
 Nome: Globals.css
 Tipo: CONFIG
-Responsabilidade: Centraliza os estilos globais da aplicação.
+Responsabilidade: Centraliza os estilos globais e tokens da aplicação.
 Padrão: BEM
 ==============================================================================
 */
-
 
 @import "../tokens/Colors.css";
 @import "../tokens/Spacing.css";
@@ -15,7 +14,7 @@ Padrão: BEM
 @import "../tokens/Shadows.css";
 @import "../tokens/BreakPoints.css";
 @import "../tokens/Transitions.css";
- 
+
 @import "../base/Reset.css";
 @import "../base/Fonts.css";
 @import "../base/Animations.css";
@@ -28,10 +27,10 @@ Padrão: BEM
 @import "../components/Header.css";
 @import "../components/Footer.css";
 
-@import "@/sections/about/About.css";
-@import "@/sections/certificates/Certificates.css";
-@import "@/sections/contact/Contact.css";
-@import "@/sections/experience/Experience.css";
-@import "@/sections/hero/Hero.css";
-@import "@/sections/projects/Projects.css";
-@import "@/sections/skills/Skills.css";
+@import "../../sections/hero/Hero.css";
+@import "../../sections/about/About.css";
+@import "../../sections/skills/Skills.css";
+@import "../../sections/projects/Projects.css";
+@import "../../sections/experience/Experience.css";
+@import "../../sections/certificates/Certificates.css";
+@import "../../sections/contact/Contact.css";

@@ -2,7 +2,8 @@
 ==============================================================================
 Nome: HeroSection.vue
 Tipo: COMPONENT
-Responsabilidade: Renderiza uma seção visual da aplicação.
+Responsabilidade: Renderiza a dobra principal (Hero) com posicionamento e CTAs.
+Dependências: BaseBadge, BaseButton, Container, Section, profile
 Padrão: BEM
 ==============================================================================
 -->
@@ -16,9 +17,9 @@ import Section from '@/components/layout/Section.vue'
 </script>
 
 <template>
-  <Section class="hero-section">
+  <Section id="hero" class="hero-section">
     <Container class="hero-container">
-      <div class="hero-content">
+      <div class="hero-content animate-fadeInUp">
         <BaseBadge class="hero-badge">
           {{ profile.role }}
         </BaseBadge>
@@ -43,19 +44,23 @@ import Section from '@/components/layout/Section.vue'
             Ver projetos
           </BaseButton>
 
-          <BaseButton 
-            class="hero-actions"
+          <BaseButton
             variant="secondary"
-            href="/cv/curriculo.pdf"
-            target="_blank"
-            rel="noopener noreferrer"
+            href="https://github.com/manzano-pje"
           >
-            Ver currículo
+            GitHub
+          </BaseButton>
+
+          <BaseButton
+            variant="ghost"
+            href="https://www.linkedin.com/in/paulo-manzano"
+          >
+            LinkedIn
           </BaseButton>
         </div>
       </div>
 
-      <div class="hero-visual">
+      <div class="hero-visual animate-fadeIn">
         <img
           :src="profile.photo"
           :alt="profile.name"

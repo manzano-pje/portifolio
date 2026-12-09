@@ -2,7 +2,7 @@
 ==============================================================================
 Nome: experience.ts
 Tipo: CONFIG
-Responsabilidade: Centraliza os conteúdos estáticos exibidos na interface.
+Responsabilidade: Centraliza o histórico profissional exibido na linha do tempo.
 ==============================================================================
 */
 
@@ -14,40 +14,40 @@ export const experiences: Experience[] = [
     company: 'Energia Amiga',
     role: 'Gerente de Operações e Comercial',
     period: 'Novembro de 2023 – Atual',
-    description:
-      'Responsável pela gestão completa das operações e do relacionamento com clientes no setor de energia solar, acompanhando todo o fluxo operacional desde o primeiro contato até o pós-venda.\n\nA atuação envolve organização de processos, coordenação entre áreas técnicas e comerciais, gestão financeira, monitoramento das usinas solares, relacionamento com concessionárias, administração de contratos, compras e fornecedores.\n\nEssa experiência fortaleceu minha visão sistêmica de negócio, capacidade analítica e organização de processos, competências que hoje também aplico na modelagem e desenvolvimento de soluções de software.',
+     description: `Gestão ponta a ponta do ciclo de vida do cliente e das operações financeiras/contratuais — desde o primeiro contato comercial até faturamento, monitoramento operacional, gestão de inadimplência, notificações extrajudiciais, protestos e formalização/distrato de contratos.
+                               Essa atuação consolidou minha visão sistêmica de regras de negócio críticas, estados operacionais e auditoria, competências aplicadas diretamente na modelagem de sistemas backend em Java.`,
+    activities: [
+      'Regras de Negócio & Contratos',
+      'Gestão Financeira & Compliance',
+      'Operações Ponta a Ponta',
+      'Visão Sistêmica',
+    ],
   },
   {
     id: 'simbiose-ventures',
     company: 'Simbiose Ventures',
     role: 'Desenvolvedor Back-end Java',
-    period: '',
+    period: 'Experiência Técnica',
     description:
-      'Participação no desenvolvimento de APIs REST e aplicações corporativas utilizando Java e Spring Boot, aplicando boas práticas de desenvolvimento, integração entre sistemas e arquitetura em camadas.',
+      'Desenvolvimento e manutenção de APIs RESTful e aplicações corporativas utilizando Java e Spring Boot, aplicando arquitetura em camadas, persistência relacional e integração entre sistemas.',
+    activities: ['Java', 'Spring Boot', 'APIs REST', 'Arquitetura em Camadas'],
   },
   {
     id: 'devsfree',
     company: 'DevsFree',
     role: 'Desenvolvedor Back-end Java',
-    period: '',
+    period: 'Projetos Colaborativos',
     description:
-      'Desenvolvimento colaborativo de aplicações Back-end utilizando Java e Spring Boot, com foco em arquitetura de software, APIs REST e metodologias ágeis.',
+      'Desenvolvimento colaborativo de serviços backend com Java e Spring Boot, aplicando boas práticas de Clean Code, versionamento Git/GitHub e metodologias ágeis (Scrum/Kanban).',
+    activities: ['Java', 'Spring Boot', 'Git & GitHub', 'Scrum'],
   },
   {
     id: 'acrb',
     company: 'ACRB',
-    role: 'Responsável pelo Departamento de Editoração Eletrônica e Marketing',
-    period: '',
+    role: 'Coordenador de Editoração Eletrônica e Marketing',
+    period: '16+ anos de atuação',
     description:
-      'Atuação durante mais de 16 anos na coordenação do departamento de Editoração Eletrônica e Marketing, sendo responsável pelo planejamento, organização dos processos, produção editorial, comunicação visual e gestão das atividades do setor.\n\nEssa experiência consolidou competências que hoje fazem parte da minha atuação profissional:',
-    activities: [
-      'Organização',
-      'Planejamento',
-      'Liderança',
-      'Comunicação',
-      'Gestão de Processos',
-      'Resolução de Problemas',
-      'Visão de Negócio',
-    ],
+      'Liderança de equipe e coordenação de processos produtivos, planejamento de entregas e comunicação visual, consolidando disciplina operacional, organização e foco em resultado.',
+    activities: ['Liderança', 'Gestão de Processos', 'Planejamento', 'Resolução de Problemas'],
   },
 ]
